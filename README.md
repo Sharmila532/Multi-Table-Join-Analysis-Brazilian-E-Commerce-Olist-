@@ -44,4 +44,3 @@ tables to show the equivalent syntax across both tools.
 - Orders delivered later than estimated show visibly lower review scores
 - [Payment type] dominates transaction volume; [state] leads in total revenue
 
-## Repo Structure
