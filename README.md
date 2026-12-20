@@ -38,9 +38,3 @@ tables to show the equivalent syntax across both tools.
    review score, payment type mix, and regional spend
 5. **Dashboard** — rebuilt the same views in Power BI with KPI cards, slicers, and a
    regional map (see build steps above)
-
-## Key Findings
-- e.g. [Category] drives the highest revenue despite not having the most orders
-- Orders delivered later than estimated show visibly lower review scores
-- [Payment type] dominates transaction volume; [state] leads in total revenue
-
