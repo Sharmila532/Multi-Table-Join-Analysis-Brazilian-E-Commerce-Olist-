@@ -37,4 +37,4 @@ tables to show the equivalent syntax across both tools.
 4. **Visualize** the joined result in Python: revenue by category, delivery delay vs
    review score, payment type mix, and regional spend
 5. **Dashboard** — rebuilt the same views in Power BI with KPI cards, slicers, and a
-   regional map (see build steps above)
+   regional map.
